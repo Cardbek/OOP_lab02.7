@@ -1,0 +1,22 @@
+﻿  pch.cpp
+  UnitTest1.cpp
+D:\Coding\OOP\lab2.7\lab2.7\DigitString.cpp(76,22): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab2.7\lab2.7\DigitString.cpp(76,48): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab2.7\lab2.7\DigitString.cpp(90,23): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab2.7\lab2.7\DigitString.cpp(90,49): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab2.7\lab2.7\DigitString.cpp(105,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab2.7\lab2.7\DigitString.cpp(105,33): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+     Creating library D:\Coding\OOP\lab2.7\x64\Debug\UnitTest1.lib and object D:\Coding\OOP\lab2.7\x64\Debug\UnitTest1.exp
+  UnitTest1.vcxproj -> D:\Coding\OOP\lab2.7\x64\Debug\UnitTest1.dll
